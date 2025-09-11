@@ -4,21 +4,17 @@ class Hello
 
  public static void main(String a[]) 
  {
-    byte num = 120;
+  let num = 0b101;
 
-    int num = 12345;
+  let num = 10_00_00_00
 
-    short num = 123
+  boolean num = 1 // error
+   char c = 'a';
 
-    long num = 123143
+   c++;
 
-    float num = 123.123f;
+   System.out.println(c);
 
-    double num = 123.123;
-
-    char num = 'A';
-
-    boolean num = true;
   }
 
 } 
