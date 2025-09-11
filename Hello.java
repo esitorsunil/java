@@ -4,16 +4,16 @@ class Hello
 
  public static void main(String a[]) 
  {
-  let num = 0b101;
+  byte c = 10;
+  byte b = 20;
 
-  let num = 10_00_00_00
+  int result = c + b;
 
-  boolean num = 1 // error
-   char c = 'a';
+  byte d = 10;
 
-   c++;
+  int e = (byte) (d + c);
 
-   System.out.println(c);
+   System.out.println(e);
 
   }
 
